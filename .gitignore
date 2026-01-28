@@ -1,0 +1,106 @@
+# =========================
+# 🐍 Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Byte-compiled / optimized
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# 🌱 Virtual Environment
+# =========================
+myenv/
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# =========================
+# 🧠 VS Code
+# =========================
+.vscode/
+.history/
+*.code-workspace
+
+# =========================
+# 📊 Freqtrade
+# =========================
+# User data & runtime files
+user_data/backtest_results/
+user_data/hyperopt_results/
+user_data/logs/
+user_data/plot/
+user_data/data/binance/
+user_data/data/kraken/
+user_data/data/*
+user_data/*.json.bak
+
+# SQLite DBs
+*.sqlite
+*.db
+
+# Freqtrade logs
+*.log
+
+# Strategy backups
+*.bak
+
+# =========================
+# 🔐 Secrets (VERY IMPORTANT)
+# =========================
+config.json
+config_live.json
+config_private.json
+secrets.json
+*.pem
+*.key
+*.env
+.env.*
+
+# =========================
+# 🖥 OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 📦 Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# 🧪 Testing / coverage
+# =========================
+.coverage
+htmlcov/
+.tox/
+.nox/
+pytest_cache/
+
+# =========================
+# 🧰 Misc
+# =========================
+*.swp
+*.swo
+*.tmp
+*.temp

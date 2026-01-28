@@ -1,0 +1,21 @@
+"dry_run": true,
+"stake_currency": "USDT",
+"stake_amount": "unlimited",
+"max_open_trades": 3,
+"strategy": "Simple",
+"timeframe": "3m",
+"telegram": {
+    "enabled": true,
+    "token": "7250092480:AAHPFLK_OmYFbIZbMGbp5RCHTiI1-VIlFCQ",
+    "chat_id": "926220059"
+},
+"exchange": {
+    "name": "binance",
+    "key": "your_api_key_here",
+    "secret": "your_api_secret_here",
+    "ccxt_config": {},
+    "ccxt_async_config": {},
+    "pair_whitelist": ["BTC/USDT"],
+    "pair_blacklist": ["BNB/.*"]
+}
+

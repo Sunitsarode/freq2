@@ -1,0 +1,102 @@
+{
+    "$schema": "https://schema.freqtrade.io/schema.json",
+    "bot_name": "freq_back",
+    "dry_run": true,
+    "dry_run_wallet": 10000,
+    "tradable_balance_ratio": 1.0,
+    "stake_currency": "USDT",
+    "stake_amount": "unlimited",
+    "fiat_display_currency": "USD",
+    "timeframe": "15m",
+    "max_open_trades":2,
+    "initial_state": "running",
+    "force_entry_enable": false,
+    
+    "strategy": "ichiSELL",
+    "trading_mode": "futures",
+    "margin_mode": "isolated",
+    "exchange": {
+        "name": "binanceusdm",
+        "type": "futures",
+        "ccxt_config": {
+            "enableRateLimit": true,
+            "rateLimit": 1200,
+            "options": {
+                "defaultType": "future"
+            },
+            "recvWindow": 5000
+        },
+        "ccxt_async_config": {
+            "enableRateLimit": true,
+            "rateLimit": 1200,
+            "options": {
+                "defaultType": "future"
+            },
+            "recvWindow": 5000
+        },
+        "trading_mode": "futures",
+        "margin_mode": "isolated",
+        "position_stacking": true,
+
+        "key": "121l5N5MZiSobncf1sXYYg8F1rLqp37woqY8fjIvD42VyCRtaTCVkM3eXb1FLTxk",
+        "secret": "9eu0kryx52PRXnEEKYGO7QcF1joAu5DwSoIEnOSc8YMEJXUg3HH2Mqr17zmNMaDo",
+        
+        "pair_whitelist": ["BTC/USDT:USDT", "ETH/USDT:USDT", "XRP/USDT:USDT", "BNB/USDT:USDT", "SOL/USDT:USDT", "TRX/USDT:USDT", "DOGE/USDT:USDT" ],
+        "pair_blacklist": []
+        },
+    "stoploss": -0.02,
+    "leverage": 10,
+    "fee": 0.001,
+    "pairlists": [
+        {
+            "method": "StaticPairList"
+        }
+    ],
+
+    "unfilledtimeout": {
+        "entry": 10,
+        "exit": 10,
+        "exit_timeout_count": 0,
+        "unit": "minutes"
+    },
+
+    "entry_pricing": {
+        "price_side": "same",
+        "use_order_book": true,
+        "order_book_top": 1,
+        "price_last_balance": 0.0,
+        "check_depth_of_market": {
+            "enabled": false,
+            "bids_to_ask_delta": 1
+        }
+    },
+
+    "exit_pricing": {
+        "price_side": "same",
+        "use_order_book": true,
+        "order_book_top": 1
+    },
+
+    "telegram": {
+    "enabled": true,
+    "token": "8168371918:AAEjNhKod18MHhL6zafFiE5PZXNh9IxAzck", 
+    "chat_id": "926220059"
+},
+
+    "api_server": {
+        "enabled": true,
+        "listen_ip_address": "64.227.183.105",
+        "listen_port": 8082,
+        "verbosity": "error",
+        "enable_openapi": true,
+        "jwt_secret_key": "your_secret_key_here",
+        "ws_token": "your_ws_token_here",
+        "CORS_origins": [],
+        "username": "sanatan",
+        "password": "sanatan131"
+    },
+
+    "internals": {
+        "process_throttle_secs": 5
+    }
+}
