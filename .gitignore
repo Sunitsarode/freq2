@@ -104,3 +104,5 @@ pytest_cache/
 *.swo
 *.tmp
 *.temp
+*.dryrun.*
+*.sqlite*
